@@ -1,0 +1,1 @@
+import{_ as t,o as a,c as n,ae as i}from"./chunks/framework.BidWsogY.js";const g=JSON.parse('{"title":"About Andrew Ya","description":"","frontmatter":{},"headers":[],"relativePath":"about.md","filePath":"about.md"}'),o={name:"about.md"};function r(s,e,l,d,c,h){return a(),n("div",null,[...e[0]||(e[0]=[i("",39)])])}const m=t(o,[["render",r]]);export{g as __pageData,m as default};
